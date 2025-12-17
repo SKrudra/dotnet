@@ -1,0 +1,50 @@
+# Ignore build outputs
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / VS Code workspace settings
+.vscode/
+
+# Rider
+.idea/
+
+# NuGet
+packages/
+*.nupkg
+.nuget/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Resharper
+_ReSharper*/
+*~.resharper
+
+# Dotnet publish output
+publish/
+artifacts/
+
+# Temporary files
+*.tmp
+*.cache
+
+# Project lock / assets (generated)
+project.lock.json
+project.fragment.lock.json
+project.assets.json
+
+# Other
+*.db
+*.bak
+*.swp
